@@ -1,0 +1,111 @@
+
+
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #FAFAFA; /* Fundo levemente cinza */
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* ==================================
+   CABEÇALHO
+   ================================== */
+
+.header-cadastro {
+    width: 100%;
+    height: 60px;
+    background-color: #f08d17;
+    /* background-color: #f15125; */
+    color: white;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 1rem;
+    position: relative;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25); /* Sombra sutil */
+}
+
+.div-Cadastro h2 {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.header-log-out {
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.logout {
+    height: 30px;
+    width: auto;
+    display: block;
+    cursor: pointer;
+}
+
+
+/* ==================================
+   CONTEÚDO PRINCIPAL (BOTÕES)
+   ================================== */
+
+.main-menu {
+    padding-top: 10rem;
+}
+
+.sessao-botao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.sessao-botao button {
+    width: 85vw;
+    max-width: 400px;
+    padding: 1.2rem;
+    background-color: #ffffff;
+    color: #000000;
+    border: 2px solid transparent; 
+    border-radius: 8px;
+    font-size: 1.1rem;
+    text-align: center;
+    cursor: pointer;
+
+    /* box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.194);  */
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+    /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
+}
+
+/* Efeitos de Interação para os Botões */
+
+/* Quando o mouse está em cima */
+.sessao-botao button:hover {
+
+    border-color: #f7941e; /* Mesma cor laranja do header */
+    /* background-color: #d1d1d1; Escurece um pouco o fundo */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); 
+
+}
+
+/* Apenas durante o clique do mouse */
+.sessao-botao button:active {
+
+    /* border-color: #f15225;  */
+    border-color: #f7941e;
+    transform: scale(0.98); /* Efeito de 'pressionar' o botão */
+    
+}
